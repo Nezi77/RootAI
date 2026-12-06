@@ -22,11 +22,12 @@ jobs:
       - name: Set up Android SDK and NDK
         uses: android-actions/setup-android@v3
         with:
-          ndk-version: "27.1.12297006"
+          cmdline-tools-version: "16.0"
           packages: |
             platform-tools
             platforms;android-34
             build-tools;34.0.0
+            ndk;27.1.12297006
 
       - name: Set up Rust toolchain
         uses: dtolnay/rust-toolchain@stable
