@@ -1,0 +1,3 @@
+# Стартовый Baseline Profile (ручной). Точный профиль: Macrobenchmark + BaselineProfileRule.
+HSPLcom/rootai/**;->**(**)**
+Lcom/rootai/**;
